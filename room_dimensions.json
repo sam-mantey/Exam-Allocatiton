@@ -1,0 +1,121 @@
+{
+    "A7": {
+        "cols": 6,
+        "rows": 9,
+        "total_capacity": 54,
+        "course1_capacity": 27,
+        "course2_capacity": 27
+    },
+    "A8": {
+        "cols": 6,
+        "rows": 7,
+        "total_capacity": 42,
+        "course1_capacity": 21,
+        "course2_capacity": 21
+    },
+    "A9": {
+        "cols": 6,
+        "rows": 9,
+        "total_capacity": 54,
+        "course1_capacity": 27,
+        "course2_capacity": 27
+    },
+    "A10": {
+        "cols": 6,
+        "rows": 11,
+        "total_capacity": 66,
+        "course1_capacity": 33,
+        "course2_capacity": 33
+    },
+    "FF1": {
+        "cols": 8,
+        "rows": 25,
+        "total_capacity": 200,
+        "course1_capacity": 100,
+        "course2_capacity": 100
+    },
+    "FF5": {
+        "cols": 7,
+        "rows": 20,
+        "total_capacity": 140,
+        "course1_capacity": 80,
+        "course2_capacity": 60
+    },
+    "FF24": {
+        "cols": 7,
+        "rows": 70,
+        "total_capacity": 490,
+        "course1_capacity": 280,
+        "course2_capacity": 210
+    },
+    "GF17": {
+        "cols": 6,
+        "rows": 17,
+        "total_capacity": 102,
+        "course1_capacity": 51,
+        "course2_capacity": 51
+    },
+    "GF18": {
+        "cols": 6,
+        "rows": 11,
+        "total_capacity": 66,
+        "course1_capacity": 33,
+        "course2_capacity": 33
+    },
+    "GF19": {
+        "cols": 6,
+        "rows": 8,
+        "total_capacity": 48,
+        "course1_capacity": 24,
+        "course2_capacity": 24
+    },
+    "SF1": {
+        "cols": 18,
+        "rows": 25,
+        "total_capacity": 450,
+        "course1_capacity": 225,
+        "course2_capacity": 225
+    },
+    "SF7": {
+        "cols": 7,
+        "rows": 25,
+        "total_capacity": 175,
+        "course1_capacity": 100,
+        "course2_capacity": 75
+    },
+    "SF8": {
+        "cols": 7,
+        "rows": 25,
+        "total_capacity": 175,
+        "course1_capacity": 100,
+        "course2_capacity": 75
+    },
+    "SF19": {
+        "cols": 7,
+        "rows": 25,
+        "total_capacity": 175,
+        "course1_capacity": 100,
+        "course2_capacity": 75
+    },
+    "SF20": {
+        "cols": 7,
+        "rows": 25,
+        "total_capacity": 175,
+        "course1_capacity": 100,
+        "course2_capacity": 75
+    },
+    "TF1": {
+        "cols": 10,
+        "rows": 25,
+        "total_capacity": 250,
+        "course1_capacity": 125,
+        "course2_capacity": 125
+    },
+    "TF34": {
+        "cols": 8,
+        "rows": 15,
+        "total_capacity": 120,
+        "course1_capacity": 60,
+        "course2_capacity": 60
+    }
+}

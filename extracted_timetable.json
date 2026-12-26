@@ -1,0 +1,6177 @@
+[
+    {
+        "Date": "TUESDAY APRIL 7, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "OPT 655 Clinical Competency",
+        "Class": "OD6",
+        "Candidates": "104",
+        "To_Print": "",
+        "Venues": [
+            "OPT CLINIC"
+        ]
+    },
+    {
+        "Date": "TUESDAY APRIL 7, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "BIOL 157 Biological Chemistry I",
+        "Class": "B1",
+        "Candidates": "502",
+        "To_Print": "528",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "TUESDAY APRIL 7, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "BCHEM 365 Biophysics",
+        "Class": "B3",
+        "Candidates": "478",
+        "To_Print": "503",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20",
+            "FF5"
+        ]
+    },
+    {
+        "Date": "TUESDAY APRIL 7, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "SOC 151 Introduction to Sociology I",
+        "Class": "B2",
+        "Candidates": "187",
+        "To_Print": "197",
+        "Venues": [
+            "TF1",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "TUESDAY APRIL 7, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "MET 451 Aviation Meteorology",
+        "Class": "MET4",
+        "Candidates": "51",
+        "To_Print": "55",
+        "Venues": [
+            "TF 34"
+        ]
+    },
+    {
+        "Date": "TUESDAY APRIL 7, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "OPT 367 Principles & Practice of Refraction",
+        "Class": "OD3",
+        "Candidates": "130",
+        "To_Print": "138",
+        "Venues": [
+            "FF1",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "TUESDAY APRIL 7, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "NUT 255 Food Analysis",
+        "Class": "NUT2",
+        "Candidates": "217",
+        "To_Print": "220",
+        "Venues": [
+            "FF1",
+            "FF5",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "TUESDAY APRIL 7, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "CHEM 581 Surface Chemistry and Catalysis",
+        "Class": "PG1",
+        "Candidates": "3",
+        "To_Print": "4",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "TUESDAY APRIL 7, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "CHEM 455 Molecular Spectroscopy & Photoc",
+        "Class": "C4",
+        "Candidates": "88",
+        "To_Print": "93",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "TUESDAY APRIL 7, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "CSM 553 Software Design and Architecture",
+        "Class": "PG1",
+        "Candidates": "80",
+        "To_Print": "85",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "TUESDAY APRIL 7, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "FST 551 Food Chemistry",
+        "Class": "PG1",
+        "Candidates": "9",
+        "To_Print": "10",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "TUESDAY APRIL 7, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "PHY 451 Atomic Physics I",
+        "Class": "P4",
+        "Candidates": "75",
+        "To_Print": "80",
+        "Venues": [
+            "GF17",
+            "GF18"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 7, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "OPT 655 Clinical Competency",
+        "Class": "OD6",
+        "Candidates": "104",
+        "To_Print": "",
+        "Venues": [
+            "OPT CLINIC"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 7, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "MIT 551 Developmental Enterprise Systems",
+        "Class": "PG1",
+        "Candidates": "23",
+        "To_Print": "25",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 7, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "BCHEM 353 Metabolism in Health and Diseases III",
+        "Class": "BC3",
+        "Candidates": "371",
+        "To_Print": "391",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 7, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "NUT 153 Determinants of Health & Disease I",
+        "Class": "NUT1",
+        "Candidates": "198",
+        "To_Print": "209",
+        "Venues": [
+            "FF1",
+            "FF5",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 7, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "NUT 551 Food Safety and Hygiene",
+        "Class": "PG1",
+        "Candidates": "28",
+        "To_Print": "30",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 7, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "FSC 555 Crime Scene Investigation",
+        "Class": "PG1",
+        "Candidates": "3",
+        "To_Print": "4",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 7, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "BACG 551 Genomes and Gene Expression",
+        "Class": "PG1",
+        "Candidates": "17",
+        "To_Print": "19",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 7, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "CSM 287 Programming with Basic",
+        "Class": "C2",
+        "Candidates": "172",
+        "To_Print": "182",
+        "Venues": [
+            "TF1",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 7, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "SOC 151 Introduction to Sociology",
+        "Class": "OD2",
+        "Candidates": "135",
+        "To_Print": "143",
+        "Venues": [
+            "GF17",
+            "GF18",
+            "GF19",
+            "FF5"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 7, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "PHYG 573 Applied Hydrology",
+        "Class": "PG1",
+        "Candidates": "3",
+        "To_Print": "4",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 7, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "OPT 151 Introduction to Optometry",
+        "Class": "OD1",
+        "Candidates": "144",
+        "To_Print": "152",
+        "Venues": [
+            "GF17",
+            "GF18",
+            "GF19",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 7, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "STAT 153 Statistical Methods I",
+        "Class": "FST2",
+        "Candidates": "177",
+        "To_Print": "187",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 7, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "MATH 379 Numerical Analysis",
+        "Class": "M3",
+        "Candidates": "95",
+        "To_Print": "101",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 7, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "CHEM 155 Basic Physical Chemistry I",
+        "Class": "P1",
+        "Candidates": "65",
+        "To_Print": "69",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 7, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "OPT 655 Clinical Competency",
+        "Class": "OD6",
+        "Candidates": "104",
+        "To_Print": "",
+        "Venues": [
+            "OPT CLINIC"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 7, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MATH 397 Partial differential equation For Physics",
+        "Class": "P3",
+        "Candidates": "77",
+        "To_Print": "82",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 7, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "PHY 251 Electronics 1",
+        "Class": "P2",
+        "Candidates": "108",
+        "To_Print": "114",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 7, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BCHEM 453 Enzymes I",
+        "Class": "BC4",
+        "Candidates": "297",
+        "To_Print": "313",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 7, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BACG 751 Current Advances in Bioinformatics",
+        "Class": "PhD",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 7, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BCHEM 561 Advanced Cell Biology",
+        "Class": "PG1",
+        "Candidates": "32",
+        "To_Print": "35",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 7, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MSTAT 553 Statistical Inference",
+        "Class": "PG1",
+        "Candidates": "27",
+        "To_Print": "29",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 7, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "FST 753 Advanced Non-Thermal Food Processing",
+        "Class": "PhD",
+        "Candidates": "5",
+        "To_Print": "6",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 7, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "CSM 153 Circuit Theory",
+        "Class": "CS1",
+        "Candidates": "420",
+        "To_Print": "442",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 7, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MATH 499 Cosmology",
+        "Class": "M4",
+        "Candidates": "18",
+        "To_Print": "20",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 7, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MATH 491 GEOMETRY I",
+        "Class": "M4",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 7, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MATH 495 Number Theory I",
+        "Class": "M4",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 7, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "ACTS 457 Loss Models",
+        "Class": "AS4",
+        "Candidates": "92",
+        "To_Print": "98",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 7, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "CHEM 355 Surface Chemistry & Phase Equilibria",
+        "Class": "C3",
+        "Candidates": "117",
+        "To_Print": "124",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "OPT 655 Clinical Competency",
+        "Class": "OD6",
+        "Candidates": "104",
+        "To_Print": "",
+        "Venues": [
+            "OPT CLINIC"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "ENGL 263 Literature in English I",
+        "Class": "BIT2",
+        "Candidates": "394",
+        "To_Print": "415",
+        "Venues": [
+            "TF1",
+            "TF34",
+            "FF1",
+            "FF5",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "MATH 551/751 Methods of Applied Mathematics",
+        "Class": "PG1",
+        "Candidates": "30",
+        "To_Print": "33",
+        "Venues": [
+            "SF7"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "MATH 781 Fractional Calculus",
+        "Class": "PhD",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "BTC 559 Agricultural Biotechnology",
+        "Class": "PG1",
+        "Candidates": "5",
+        "To_Print": "6",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "ACTS 761 Advanced Financial Mathematics",
+        "Class": "PhD",
+        "Candidates": "3",
+        "To_Print": "4",
+        "Venues": [
+            "SF20"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "FST 451 Food Hygiene & Sanitation",
+        "Class": "FST4",
+        "Candidates": "75",
+        "To_Print": "80",
+        "Venues": [
+            "A7",
+            "A8",
+            "A9",
+            "A10"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "OPT 655 Clinical Competency",
+        "Class": "OD6",
+        "Candidates": "104",
+        "To_Print": "",
+        "Venues": [
+            "OPT CLINIC"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "PST 551 Advanced General Chemistry",
+        "Class": "PG1",
+        "Candidates": "3",
+        "To_Print": "4",
+        "Venues": [
+            "SF20"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "NUT 571 Pathoological Basis of Nutrition Related Diseases",
+        "Class": "PG1",
+        "Candidates": "22",
+        "To_Print": "3",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "BCHEM 753 Cytogenetics",
+        "Class": "PG1",
+        "Candidates": "4",
+        "To_Print": "5",
+        "Venues": [
+            "FF5"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "CHEM 159 Foundation Chemistry I",
+        "Class": "FST1",
+        "Candidates": "93",
+        "To_Print": "99",
+        "Venues": [
+            "SF20"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "ENGL 263 Literature in English I",
+        "Class": "ES2",
+        "Candidates": "158",
+        "To_Print": "167",
+        "Venues": [
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "MATH 173 Logic And Set Theory",
+        "Class": "M1",
+        "Candidates": "114",
+        "To_Print": "121",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "FST 351 Food Chemistry",
+        "Class": "FST3",
+        "Candidates": "136",
+        "To_Print": "147",
+        "Venues": [
+            "GF17",
+            "GF18",
+            "GF19",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "DRS 363 Biostatistics I",
+        "Class": "OD4",
+        "Candidates": "161",
+        "To_Print": "170",
+        "Venues": [
+            "TF1",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "PHYG 557 Seismic Theory and Data Acquisition",
+        "Class": "PG1",
+        "Candidates": "6",
+        "To_Print": "7",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "BIOL 555 Ecosystems, Conservation and Vegetation Analysis",
+        "Class": "PG1",
+        "Candidates": "36",
+        "To_Print": "39",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "PHYS 555 Electronics and Optical Properties of Solids",
+        "Class": "PG1",
+        "Candidates": "8",
+        "To_Print": "9",
+        "Venues": [
+            "TF 34"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "BIOL 457 Food and Indusrtial Biology",
+        "Class": "B4",
+        "Candidates": "381",
+        "To_Print": "401",
+        "Venues": [
+            "TF1",
+            "TF34",
+            "FF1",
+            "FF5",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "ACTS 551 Financial Mathematics I",
+        "Class": "PG1",
+        "Candidates": "3",
+        "To_Print": "4",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "PHYN 553 Nuclear Safety, Security and Safeguards",
+        "Class": "PG1",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "MET 555 Atmospheric Physics",
+        "Class": "PG1",
+        "Candidates": "5",
+        "To_Print": "6",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "PHYM 553 Metallic Materials",
+        "Class": "PG1",
+        "Candidates": "1",
+        "To_Print": "2",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "FST 751 Graduate Skill Development I",
+        "Class": "PG1",
+        "Candidates": "6",
+        "To_Print": "7",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "CHEM 573 Organic Synthesis",
+        "Class": "PG1",
+        "Candidates": "13",
+        "To_Print": "15",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "ECON 483 Introduction To Environmental & Resource Economics",
+        "Class": "ES4",
+        "Candidates": "100",
+        "To_Print": "106",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BCHEM 161 Introductory Laboratory Techniques",
+        "Class": "BC3",
+        "Candidates": "383",
+        "To_Print": "400",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MATH 455 Mathematical Biology",
+        "Class": "M4",
+        "Candidates": "41",
+        "To_Print": "44",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "CSM 477 Data Communications",
+        "Class": "CS4",
+        "Candidates": "506",
+        "To_Print": "532",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "OPT 551 Contact Lens",
+        "Class": "OD5",
+        "Candidates": "100",
+        "To_Print": "106",
+        "Venues": [
+            "A7",
+            "A8",
+            "A9",
+            "A10"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "CSDF 551 Information Security",
+        "Class": "PG1",
+        "Candidates": "29",
+        "To_Print": "31",
+        "Venues": [
+            "FF24"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "OPT 655 Clinical Competency",
+        "Class": "OD6",
+        "Candidates": "104",
+        "To_Print": "",
+        "Venues": [
+            "OPT CLINIC"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "ECON 151 Elements of Economics I",
+        "Class": "C3",
+        "Candidates": "98",
+        "To_Print": "104",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 8, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "PHY 355 Environmental Physics I",
+        "Class": "P3",
+        "Candidates": "84",
+        "To_Print": "89",
+        "Venues": [
+            "A7",
+            "A8",
+            "A9",
+            "A10"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "CHEM 791 Surface Chemistry and Catalysis",
+        "Class": "PhD1",
+        "Candidates": "1",
+        "To_Print": "2",
+        "Venues": [
+            "FF5"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "MIT 553 Computer Organization and Operating Systems",
+        "Class": "PG1",
+        "Candidates": "23",
+        "To_Print": "25",
+        "Venues": [
+            "FF5"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "BIOL 351 Chordate Development & Evolution I",
+        "Class": "B3",
+        "Candidates": "478",
+        "To_Print": "503",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "CHEM 475 Modern Trends in Chemistry",
+        "Class": "C4",
+        "Candidates": "7",
+        "To_Print": "8",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "FST 457 Food Produt Development",
+        "Class": "FST 4",
+        "Candidates": "75",
+        "To_Print": "80",
+        "Venues": [
+            "FF1"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "OPT 369 Dispensing Optics I",
+        "Class": "OD3",
+        "Candidates": "130",
+        "To_Print": "138",
+        "Venues": [
+            "GF17",
+            "GF18",
+            "GF19",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "OPT 655 Clinical Competency",
+        "Class": "OD6",
+        "Candidates": "104",
+        "To_Print": "",
+        "Venues": [
+            "OPT CLINIC"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "ENVS 353 Hydrology",
+        "Class": "ES3",
+        "Candidates": "155",
+        "To_Print": "164",
+        "Venues": [
+            "FF5",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "BCHEM 355 Analytical Biochemistry I",
+        "Class": "BC3",
+        "Candidates": "378",
+        "To_Print": "398",
+        "Venues": [
+            "TF1",
+            "TF34",
+            "FF1",
+            "FF5",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "NUT 573 Nutrition in Emergency",
+        "Class": "PG1",
+        "Candidates": "15",
+        "To_Print": "16",
+        "Venues": [
+            "SF8"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "BCHEM 703 Recent Trends in Molecular Genetics",
+        "Class": "PhD",
+        "Candidates": "1",
+        "To_Print": "2",
+        "Venues": [
+            "SF8"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "CHEM 551 Separation Methods",
+        "Class": "PG1",
+        "Candidates": "10",
+        "To_Print": "12",
+        "Venues": [
+            "SF8"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "STAT 769 Algorithm foor Data Science",
+        "Class": "PG1",
+        "Candidates": "3",
+        "To_Print": "4",
+        "Venues": [
+            "SF8"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "BIT 263 Progamming with Visual Basic",
+        "Class": "BIT2",
+        "Candidates": "394",
+        "To_Print": "403",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "BCHEM 451 Human Nutrition and Introduction to Dietetics",
+        "Class": "BC4",
+        "Candidates": "104",
+        "To_Print": "110",
+        "Venues": [
+            "SF1"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "PHYG Advanced Electrical and Electromagnetic Methods",
+        "Class": "PG1",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "SF8"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "CHEM 771 Total Synthesis of Natural Products I",
+        "Class": "PhD1",
+        "Candidates": "1",
+        "To_Print": "2",
+        "Venues": [
+            "SF8"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "ENVS 751 Advanced Risk Assessment of Contaminants",
+        "Class": "PhD",
+        "Candidates": "5",
+        "To_Print": "6",
+        "Venues": [
+            "SF8"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "FST 251 Food Engineering I",
+        "Class": "FST2",
+        "Candidates": "177",
+        "To_Print": "187",
+        "Venues": [
+            "TF1",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "LAW 471 Insurance Law",
+        "Class": "AS4",
+        "Candidates": "92",
+        "To_Print": "98",
+        "Venues": [
+            "FF1"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "STAT 471 Applied Time Series Analysis",
+        "Class": "ST4",
+        "Candidates": "68",
+        "To_Print": "72",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "MET 353 Satellite & Radar Meteorology I",
+        "Class": "MET3",
+        "Candidates": "68",
+        "To_Print": "72",
+        "Venues": [
+            "SF7"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "OPT 655 Clinical Competency",
+        "Class": "OD6",
+        "Candidates": "104",
+        "To_Print": "",
+        "Venues": [
+            "OPT CLINIC"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "BACG 753 High Performance Computing",
+        "Class": "PhD",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "CSM 353 Survey of Programming Languages",
+        "Class": "CS3",
+        "Candidates": "649",
+        "To_Print": "682",
+        "Venues": [
+            "TF1",
+            "TF34",
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "OPT 153 Geometrical & Visual Optics",
+        "Class": "OD1",
+        "Candidates": "144",
+        "To_Print": "155",
+        "Venues": [
+            "FF1",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "NUT 157 Introduction To Sociology of Nutrition",
+        "Class": "DIET1",
+        "Candidates": "77",
+        "To_Print": "82",
+        "Venues": [
+            "SF7"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "PST 559 Introduction to Nano Science and Technology",
+        "Class": "PG1",
+        "Candidates": "3",
+        "To_Print": "4",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BCHEM 563/565 Experimental Molecular Genetics",
+        "Class": "PG1",
+        "Candidates": "34",
+        "To_Print": "37",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "PHY 453 Statistical Mechanics",
+        "Class": "P4",
+        "Candidates": "75",
+        "To_Print": "80",
+        "Venues": [
+            "SF8"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MET 453 Control of Air Pollution & Dispersion Meteorology",
+        "Class": "MET 4",
+        "Candidates": "51",
+        "To_Print": "55",
+        "Venues": [
+            "SF19"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MATH 571 Advanced Quantum Mechanics",
+        "Class": "PG1",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "SF19"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MATH 457 Scientific Computing",
+        "Class": "M4",
+        "Candidates": "50",
+        "To_Print": "54",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "STAT 357 Regression Analysis",
+        "Class": "M3",
+        "Candidates": "95",
+        "To_Print": "101",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "MORNING SESSION (8.30 am - 10.30 am)",
+        "Course": "OPT 655 Clinical Competency",
+        "Class": "OD6",
+        "Candidates": "104",
+        "To_Print": "",
+        "Venues": [
+            "OPT CLINIC"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "MORNING SESSION (8.30 am - 10.30 am)",
+        "Course": "CSM 481 Information Systems I",
+        "Class": "CS4",
+        "Candidates": "506",
+        "To_Print": "532",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "MORNING SESSION (8.30 am - 10.30 am)",
+        "Course": "CSM 251 Introductory Electronics",
+        "Class": "CS2",
+        "Candidates": "647",
+        "To_Print": "680",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "MORNING SESSION (8.30 am - 10.30 am)",
+        "Course": "CHEM 761 Advanced Coordination Chemistry",
+        "Class": "PG1",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 9, 2026",
+        "Time": "MORNING SESSION (8.30 am - 10.30 am)",
+        "Course": "ENVS 251 Geochemistry",
+        "Class": "ES2",
+        "Candidates": "150",
+        "To_Print": "159",
+        "Venues": [
+            "FF1",
+            "FF5"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "ENVS 453 Water & Wastewater Treatment",
+        "Class": "ES4",
+        "Candidates": "100",
+        "To_Print": "106",
+        "Venues": [
+            "A7",
+            "A8",
+            "A9",
+            "A10"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "OPT 553 Paediatrics Optometry",
+        "Class": "OD5",
+        "Candidates": "100",
+        "To_Print": "106",
+        "Venues": [
+            "A7",
+            "A8",
+            "A9",
+            "A10"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "MATH 477 Stochastic and Financial Models I",
+        "Class": "M4",
+        "Candidates": "35",
+        "To_Print": "38",
+        "Venues": [
+            "FF24"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "BIOL 255 Vascular Plants",
+        "Class": "B2",
+        "Candidates": "359",
+        "To_Print": "378",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "CSDF 553 Research Methods and Professional Practice",
+        "Class": "PG1",
+        "Candidates": "45",
+        "To_Print": "48",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "STAT 475 Mathematics of Finance",
+        "Class": "ST4",
+        "Candidates": "17",
+        "To_Print": "19",
+        "Venues": [
+            "FF24"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "BIOL 459 Human Reproductive & Neuroendocrine Functions",
+        "Class": "B4",
+        "Candidates": "381",
+        "To_Print": "401",
+        "Venues": [
+            "TF1",
+            "TF34",
+            "FF1",
+            "FF5",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "PHY 253 Classical Mechanics I",
+        "Class": "P2",
+        "Candidates": "108",
+        "To_Print": "114",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "OPT 655 Clinical Competency",
+        "Class": "OD6",
+        "Candidates": "104",
+        "To_Print": "",
+        "Venues": [
+            "OPT CLINIC"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "PHYS 557 Statistical Mechanics",
+        "Class": "PG1",
+        "Candidates": "8",
+        "To_Print": "9",
+        "Venues": [
+            "FF1"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "BCHEM 253 Metabolism in Health & Diseases I",
+        "Class": "NUT2",
+        "Candidates": "217",
+        "To_Print": "229",
+        "Venues": [
+            "FF1",
+            "FF5",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "BTC 561 Fermentation and Enzyme",
+        "Class": "PG1",
+        "Candidates": "3",
+        "To_Print": "4",
+        "Venues": [
+            "SF20"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "BACG 557 Biological Database Management",
+        "Class": "PG1",
+        "Candidates": "10",
+        "To_Print": "12",
+        "Venues": [
+            "SF20"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "FSC 559 Instrumental Methods of Analysis",
+        "Class": "PG1",
+        "Candidates": "3",
+        "To_Print": "4",
+        "Venues": [
+            "SF1"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "MET 559 Advanced Meteorology",
+        "Class": "PG1",
+        "Candidates": "5",
+        "To_Print": "6",
+        "Venues": [
+            "SF1"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "FST 353 Postharvest Technology",
+        "Class": "FST3",
+        "Candidates": "136",
+        "To_Print": "142",
+        "Venues": [
+            "SF7",
+            "SF8"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "PHYN 555 Nuclear Law, Regulations and Legislation",
+        "Class": "PG1",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "PHYG 559 Mathematical Methods for Geophysics",
+        "Class": "PG1",
+        "Candidates": "5",
+        "To_Print": "6",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "MATH 587/787 Advanced Optimization Techniques",
+        "Class": "PG1",
+        "Candidates": "11",
+        "To_Print": "13",
+        "Venues": [
+            "SF20"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "OPT 467 Clinical Psychology",
+        "Class": "OD4",
+        "Candidates": "161",
+        "To_Print": "170",
+        "Venues": [
+            "TF1",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "ENVS 351 Solid Waste Management",
+        "Class": "ES3",
+        "Candidates": "155",
+        "To_Print": "164",
+        "Venues": [
+            "SF1",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "DIET 251 Macro and Micronutrients",
+        "Class": "DIET2",
+        "Candidates": "121",
+        "To_Print": "128",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "CSM 555 Operating System Design",
+        "Class": "PG1",
+        "Candidates": "62",
+        "To_Print": "66",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "MATH 161 Introduction to Pure Mathematics I/ MATH 171 Calculus I",
+        "Class": "ES1",
+        "Candidates": "210",
+        "To_Print": "222",
+        "Venues": [
+            "FF1",
+            "FF5",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "MATH 157 Algebra/MATHS 151",
+        "Class": "BC1",
+        "Candidates": "383",
+        "To_Print": "403",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "OPT 655 Clinical Competency",
+        "Class": "OD6",
+        "Candidates": "104",
+        "To_Print": "",
+        "Venues": [
+            "OPT CLINIC"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "ENVS 557 Environmental Policy Analysis",
+        "Class": "PG1",
+        "Candidates": "36",
+        "To_Print": "39",
+        "Venues": [
+            "SF1"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "FST 553 Food Microbiology",
+        "Class": "PG1",
+        "Candidates": "28",
+        "To_Print": "30",
+        "Venues": [
+            "SF1"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "NUT 553 Clinical Nutrition and Therapeutics",
+        "Class": "PG1",
+        "Candidates": "29",
+        "To_Print": "31",
+        "Venues": [
+            "FF1"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BCHEM 459 Food Processing and Preservatio",
+        "Class": "C3",
+        "Candidates": "15",
+        "To_Print": "17",
+        "Venues": [
+            "SF1"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "PHY 373 Programming with Web Applications I",
+        "Class": "P3",
+        "Candidates": "14",
+        "To_Print": "16",
+        "Venues": [
+            "SF1"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MATH 555/755 Abstract Algebra",
+        "Class": "PG1",
+        "Candidates": "8",
+        "To_Print": "9",
+        "Venues": [
+            "FF24"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BCHEM 465 Medical Biochemistry",
+        "Class": "BC4",
+        "Candidates": "100",
+        "To_Print": "106",
+        "Venues": [
+            "FF1"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "CHEM 561 Recent Advances in Coordination Chemistry",
+        "Class": "PG1",
+        "Candidates": "3",
+        "To_Print": "4",
+        "Venues": [
+            "FF24"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "ECOL 551Population and Community Ecology",
+        "Class": "PG1",
+        "Candidates": "6",
+        "To_Print": "7",
+        "Venues": [
+            "FF1"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "ENTO 551 Functional Morphology of Insects",
+        "Class": "PG1",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "FF1"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MICB 551 Current Microbiological Applications",
+        "Class": "PG1",
+        "Candidates": "21",
+        "To_Print": "23",
+        "Venues": [
+            "FF24"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "PRPDB 551 Principles of Reproductive Biology",
+        "Class": "PG1",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "FF24"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BIOL 553 Parasite Biology, Disease Vectors and Zoonotic Diseases",
+        "Class": "PG1",
+        "Candidates": "4",
+        "To_Print": "5",
+        "Venues": [
+            "FF24"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BIOL 753 Advanced Scientific Writing",
+        "Class": "PhD",
+        "Candidates": "15",
+        "To_Print": "17",
+        "Venues": [
+            "FF1"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "ACTS 553 Risk Theory",
+        "Class": "PG1",
+        "Candidates": "3",
+        "To_Print": "4",
+        "Venues": [
+            "SF19"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MSTAT 561/STAT 755 Statistical Quality Control",
+        "Class": "PG1",
+        "Candidates": "15",
+        "To_Print": "17",
+        "Venues": [
+            "SF19"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "ENVS 151 General Biology",
+        "Class": "ES1",
+        "Candidates": "210",
+        "To_Print": "222",
+        "Venues": [
+            "SF7",
+            "SF8",
+            "SF19"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "NURS 257 General Health Assessment Skills and First Aid I",
+        "Class": "OD2",
+        "Candidates": "135",
+        "To_Print": "142",
+        "Venues": [
+            "SF7",
+            "SF8"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "CHEM 457 Introduction to Medical",
+        "Class": "C4",
+        "Candidates": "61",
+        "To_Print": "65",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "OPT 371 Clinical Procedure & Practice Lab II",
+        "Class": "OD3",
+        "Candidates": "130",
+        "To_Print": "138",
+        "Venues": [
+            "FF5",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BCHEM 773 Bioactive Compounds in Health and Disease",
+        "Class": "PG1",
+        "Candidates": "4",
+        "To_Print": "5",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "CHEM 255 Chemical Kinetics & State of Matter",
+        "Class": "C2",
+        "Candidates": "172",
+        "To_Print": "182",
+        "Venues": [
+            "TF1",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MATH 277 REAL ANALYSIS I",
+        "Class": "M2",
+        "Candidates": "159",
+        "To_Print": "119",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "OPT 655 Clinical Competency",
+        "Class": "OD6",
+        "Candidates": "104",
+        "To_Print": "110",
+        "Venues": [
+            "OPT CLINIC"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "CSM 255 Open Source Operating Systems",
+        "Class": "CS2",
+        "Candidates": "647",
+        "To_Print": "680",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BIT 255 Open Source Operating Systems",
+        "Class": "BIT2",
+        "Candidates": "383",
+        "To_Print": "400",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BCHEM 567 Advanced Analytical Biochemistry",
+        "Class": "PG1",
+        "Candidates": "32",
+        "To_Print": "35",
+        "Venues": [
+            "GF17"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 10, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MATH 573/773 Gravitation and Cosmology",
+        "Class": "PG1",
+        "Candidates": "4",
+        "To_Print": "5",
+        "Venues": [
+            "GF17"
+        ]
+    },
+    {
+        "Date": "MONDAY,",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "ACT 763 Advanced Actuarial Mathematics I",
+        "Class": "PhD",
+        "Candidates": "3",
+        "To_Print": "4",
+        "Venues": [
+            "GF17"
+        ]
+    },
+    {
+        "Date": "MONDAY,",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "BIOL 155 Plant Morphology & Anatomy",
+        "Class": "B1",
+        "Candidates": "502",
+        "To_Print": "528",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "MONDAY,",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "BCHEM 357 Fermentation",
+        "Class": "BC3",
+        "Candidates": "378",
+        "To_Print": "398",
+        "Venues": [
+            "TF1",
+            "TF34",
+            "FF1",
+            "FF24",
+            "FF5"
+        ]
+    },
+    {
+        "Date": "MONDAY,",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "CHEM 153 Basic Organic Chemistry I",
+        "Class": "BC1",
+        "Candidates": "383",
+        "To_Print": "403",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "MONDAY,",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "MATH 473 Mathematical Economics",
+        "Class": "M4",
+        "Candidates": "17",
+        "To_Print": "19",
+        "Venues": [
+            "SF2O"
+        ]
+    },
+    {
+        "Date": "MONDAY,",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "OPT 655 Clinical Competency",
+        "Class": "OD6",
+        "Candidates": "104",
+        "To_Print": "",
+        "Venues": [
+            "OPT CLINIC"
+        ]
+    },
+    {
+        "Date": "MONDAY,",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "BCHEM 259 Physical Chemistry I",
+        "Class": "BC2",
+        "Candidates": "482",
+        "To_Print": "507",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "MONDAY,",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "CSM 483 Operating System",
+        "Class": "CS4",
+        "Candidates": "506",
+        "To_Print": "532",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "MONDAY,",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "BIOL 353 Principles of Ecology II",
+        "Class": "B3",
+        "Candidates": "478",
+        "To_Print": "450",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "MONDAY,",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "FST 461 Nutrition-Sensitive Food Systems",
+        "Class": "FST4",
+        "Candidates": "8",
+        "To_Print": "9",
+        "Venues": [
+            "FF5"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 13, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "FST 355 Food Packaging & Shelf Life",
+        "Class": "FST3",
+        "Candidates": "136",
+        "To_Print": "144",
+        "Venues": [
+            "TF1",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 13, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "AE 575 Advanced Bioprocess Engineering",
+        "Class": "PhD",
+        "Candidates": "1",
+        "To_Print": "2",
+        "Venues": [
+            "FF1"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 13, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "MSTAT 555 Analysis of Categorical Data",
+        "Class": "PG1",
+        "Candidates": "26",
+        "To_Print": "28",
+        "Venues": [
+            "FF5"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 13, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "BCHEM 777 Advanced Immunology",
+        "Class": "PG1",
+        "Candidates": "4",
+        "To_Print": "5",
+        "Venues": [
+            "FF5"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 13, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "NUT 555 Public Health Nutrition",
+        "Class": "PG1",
+        "Candidates": "28",
+        "To_Print": "30",
+        "Venues": [
+            "FF1"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 13, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "FSA 751 Food Safety and Human Health",
+        "Class": "PhD",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "GF17"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 13, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "STAT 559 Statistical Methods for Research",
+        "Class": "PG1",
+        "Candidates": "20",
+        "To_Print": "22",
+        "Venues": [
+            "FF1"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 13, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "OPT 471 Law of Contract & Practice Manage",
+        "Class": "OD4",
+        "Candidates": "161",
+        "To_Print": "170",
+        "Venues": [
+            "TF1",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 13, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "BTC 551 Microbiology for Biotechnologist",
+        "Class": "PG1",
+        "Candidates": "19",
+        "To_Print": "21",
+        "Venues": [
+            "GF17"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 13, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "BIOL 181 Biology for Mathematics",
+        "Class": "ST1",
+        "Candidates": "90",
+        "To_Print": "96",
+        "Venues": [
+            "GF17",
+            "GF18",
+            "GF19"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 13, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "CSDF 555 Application Security",
+        "Class": "PG1",
+        "Candidates": "45",
+        "To_Print": "48",
+        "Venues": [
+            "FF1"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 13, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "OPT 655 Clinical Competency",
+        "Class": "OD6",
+        "Candidates": "104",
+        "To_Print": "",
+        "Venues": [
+            "OPT CLINIC"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 13, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MIT 557 Multimedia Applications and Standards",
+        "Class": "PG1",
+        "Candidates": "23",
+        "To_Print": "25",
+        "Venues": [
+            "FF24"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 13, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "CSM 357 Human Computer Interaction",
+        "Class": "CS3",
+        "Candidates": "649",
+        "To_Print": "682",
+        "Venues": [
+            "TF1",
+            "TF34",
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 13, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "ENVS 253 Agro Ecology",
+        "Class": "ES2",
+        "Candidates": "150",
+        "To_Print": "159",
+        "Venues": [
+            "FF1",
+            "FF5"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 13, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "NUT 581 Research Methods and Scientific Writing",
+        "Class": "PhD",
+        "Candidates": "7",
+        "To_Print": "8",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 13, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "ENVS 355 Enviroment and Health",
+        "Class": "ES3",
+        "Candidates": "155",
+        "To_Print": "164",
+        "Venues": [
+            "GF17",
+            "GF18",
+            "GF19",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 13, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BIOL 461 Animal Behavior",
+        "Class": "B4",
+        "Candidates": "381",
+        "To_Print": "401",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 13, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "DIET 253 Dietetics Practicum",
+        "Class": "DIET2",
+        "Candidates": "121",
+        "To_Print": "128",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 13, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "CHEM 361 Separation Methods of Analysis",
+        "Class": "C3",
+        "Candidates": "117",
+        "To_Print": "124",
+        "Venues": [
+            "FF1",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 13, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "CHEM 453 Physiologically Active Compounds",
+        "Class": "C4",
+        "Candidates": "88",
+        "To_Print": "93",
+        "Venues": [
+            "FF5"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 13, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MATH 291 Linear Algebra for Physics",
+        "Class": "P2",
+        "Candidates": "104",
+        "To_Print": "110",
+        "Venues": [
+            "GF17",
+            "GF18",
+            "GF19"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 13, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "PHY 351 Quantum Mechanics I",
+        "Class": "P3",
+        "Candidates": "84",
+        "To_Print": "89",
+        "Venues": [
+            "TF34",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 14, 2026",
+        "Time": "8.30am - 10.30am",
+        "Course": "CSM 183 Introduction to Computers I",
+        "Class": "BC2",
+        "Candidates": "399",
+        "To_Print": "420",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 14, 2026",
+        "Time": "8.30am - 10.30am",
+        "Course": "CSM 151 Information Technology I",
+        "Class": "P1",
+        "Candidates": "110",
+        "To_Print": "117",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 14, 2026",
+        "Time": "8.30am - 10.30am",
+        "Course": "BIT 151 Fundamentals of Information Technology I",
+        "Class": "BIT1",
+        "Candidates": "427",
+        "To_Print": "449",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 14, 2026",
+        "Time": "8.30am - 10.30am",
+        "Course": "OPT 157 Computing for Optometry I",
+        "Class": "OD1",
+        "Candidates": "145",
+        "To_Print": "153",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 14, 2026",
+        "Time": "8.30am - 10.30am",
+        "Course": "FST 463 Food Processing & Preservation",
+        "Class": "FST4",
+        "Candidates": "20",
+        "To_Print": "22",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 14, 2026",
+        "Time": "8.30am - 10.30am",
+        "Course": "ENTO 553 Insect Physiology",
+        "Class": "PG1",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 14, 2026",
+        "Time": "8.30am - 10.30am",
+        "Course": "ECOL 553 Restoration Ecology",
+        "Class": "PG1",
+        "Candidates": "6",
+        "To_Print": "7",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 14, 2026",
+        "Time": "8.30am - 10.30am",
+        "Course": "PARA 551 Principles of Parasitology and Parasite Ecology",
+        "Class": "PG1",
+        "Candidates": "4",
+        "To_Print": "5",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 14, 2026",
+        "Time": "8.30am - 10.30am",
+        "Course": "MICB 553 Ethics in Microbiology",
+        "Class": "PG1",
+        "Candidates": "21",
+        "To_Print": "23",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 14, 2026",
+        "Time": "8.30am - 10.30am",
+        "Course": "RPDB 553 Cell Division, Gametogenesis and Embryogenesis",
+        "Class": "PG1",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "GF19"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 14, 2026",
+        "Time": "8.30am - 10.30am",
+        "Course": "CHEM 553 Radio Chemistry",
+        "Class": "PG1",
+        "Candidates": "10",
+        "To_Print": "12",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 14, 2026",
+        "Time": "8.30am - 10.30am",
+        "Course": "ENVS 559 Occupational Health and Hazards",
+        "Class": "PG1",
+        "Candidates": "36",
+        "To_Print": "39",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 14, 2026",
+        "Time": "8.30am - 10.30am",
+        "Course": "MATH 579/779 General Topology",
+        "Class": "PG1",
+        "Candidates": "9",
+        "To_Print": "10",
+        "Venues": [
+            "GF19"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 14, 2026",
+        "Time": "8.30am - 10.30am",
+        "Course": "FST 253 Physical Chemistry of Foods",
+        "Class": "FST2",
+        "Candidates": "177",
+        "To_Print": "187",
+        "Venues": [
+            "TF1",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 14, 2026",
+        "Time": "8.30am - 10.30am",
+        "Course": "BIT 253 Developmental Systems using Java",
+        "Class": "BIT2",
+        "Candidates": "383",
+        "To_Print": "403",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 14, 2026",
+        "Time": "8.30am - 10.30am",
+        "Course": "ENVS 451 Environmental Managemnt I",
+        "Class": "MET4",
+        "Candidates": "58",
+        "To_Print": "62",
+        "Venues": [
+            "GF17"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 14, 2026",
+        "Time": "8.30am - 10.30am",
+        "Course": "BCHEM 361 Integrated Laboratory Methods I",
+        "Class": "BC3",
+        "Candidates": "378",
+        "To_Print": "398",
+        "Venues": [
+            "TF1",
+            "TF24",
+            "FF1",
+            "FF5",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 14, 2026",
+        "Time": "8.30am - 10.30am",
+        "Course": "OPT 373 Eye Movement & Binocular vision",
+        "Class": "OD3",
+        "Candidates": "130",
+        "To_Print": "138",
+        "Venues": [
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 14, 2026",
+        "Time": "8.30am - 10.30am",
+        "Course": "MATH 267 Group Theory",
+        "Class": "M2",
+        "Candidates": "159",
+        "To_Print": "168",
+        "Venues": [
+            "TF1",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "Tuesday, 14th April",
+        "Time": "12.00pm-2.00pm",
+        "Course": "ACTS 251 Mathematics of Finance I",
+        "Class": "AS2",
+        "Candidates": "127",
+        "To_Print": "134",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "Tuesday, 14th April",
+        "Time": "12.00pm-2.00pm",
+        "Course": "STAT 277 Statistical Inference I",
+        "Class": "ST2",
+        "Candidates": "93",
+        "To_Print": "99",
+        "Venues": [
+            "SF7"
+        ]
+    },
+    {
+        "Date": "Tuesday, 14th April",
+        "Time": "12.00pm-2.00pm",
+        "Course": "CHEM 253 Functional Group Chemistry",
+        "Class": "C2",
+        "Candidates": "160",
+        "To_Print": "169",
+        "Venues": [
+            "FF1",
+            "FF5"
+        ]
+    },
+    {
+        "Date": "Tuesday, 14th April",
+        "Time": "12.00pm-2.00pm",
+        "Course": "MATH 465 Optimization I",
+        "Class": "M4",
+        "Candidates": "71",
+        "To_Print": "76",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "Tuesday, 14th April",
+        "Time": "12.00pm-2.00pm",
+        "Course": "STAT 469 Operation Research I",
+        "Class": "ST4",
+        "Candidates": "78",
+        "To_Print": "83",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "Tuesday, 14th April",
+        "Time": "12.00pm-2.00pm",
+        "Course": "CSM 557 Distributed Systems",
+        "Class": "PG1",
+        "Candidates": "62",
+        "To_Print": "66",
+        "Venues": [
+            "FF24"
+        ]
+    },
+    {
+        "Date": "Tuesday, 14th April",
+        "Time": "12.00pm-2.00pm",
+        "Course": "ACTS 455 Further Topics in Life Contingencies",
+        "Class": "AS4",
+        "Candidates": "92",
+        "To_Print": "98",
+        "Venues": [
+            "SF8"
+        ]
+    },
+    {
+        "Date": "Tuesday, 14th April",
+        "Time": "12.00pm-2.00pm",
+        "Course": "CHEM 473 Introduction to Computational Chemistry",
+        "Class": "C4",
+        "Candidates": "15",
+        "To_Print": "17",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "Tuesday, 14th April",
+        "Time": "12.00pm-2.00pm",
+        "Course": "PHY 261 Programming With C++ I",
+        "Class": "P2",
+        "Candidates": "108",
+        "To_Print": "114",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "Tuesday, 14th April",
+        "Time": "12.00pm-2.00pm",
+        "Course": "PHYC 581 Advanced Programming I",
+        "Class": "PG1",
+        "Candidates": "16",
+        "To_Print": "18",
+        "Venues": [
+            "SF1"
+        ]
+    },
+    {
+        "Date": "Tuesday, 14th April",
+        "Time": "12.00pm-2.00pm",
+        "Course": "FST 559 Food Analysis Laboratory",
+        "Class": "PG1",
+        "Candidates": "20",
+        "To_Print": "22",
+        "Venues": [
+            "SF1"
+        ]
+    },
+    {
+        "Date": "Tuesday, 14th April 2026",
+        "Time": "3.30pm-5.30pm",
+        "Course": "BME 371 Ophthalmic Instrumentation",
+        "Class": "OD2",
+        "Candidates": "135",
+        "To_Print": "143",
+        "Venues": [
+            "TF1",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "Tuesday, 14th April 2026",
+        "Time": "3.30pm-5.30pm",
+        "Course": "NUT 253 Nutrition through the LIve Cycle",
+        "Class": "NUT2h",
+        "Candidates": "217",
+        "To_Print": "224",
+        "Venues": [
+            "FF1",
+            "FF5",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "Tuesday, 14th April 2026",
+        "Time": "3.30pm-5.30pm",
+        "Course": "BIOL 755 Global Change Biology",
+        "Class": "PhD",
+        "Candidates": "12",
+        "To_Print": "13",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "Tuesday, 14th April 2026",
+        "Time": "3.30pm-5.30pm",
+        "Course": "RPDB 751 Reproductive Physiology",
+        "Class": "PhD",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "Tuesday, 14th April 2026",
+        "Time": "3.30pm-5.30pm",
+        "Course": "ACTS 555 Survival Models",
+        "Class": "PG1",
+        "Candidates": "3",
+        "To_Print": "4",
+        "Venues": [
+            "SF1"
+        ]
+    },
+    {
+        "Date": "Tuesday, 14th April 2026",
+        "Time": "3.30pm-5.30pm",
+        "Course": "PST 555 Polymerization Processes",
+        "Class": "PG1",
+        "Candidates": "3",
+        "To_Print": "4",
+        "Venues": [
+            "SF1"
+        ]
+    },
+    {
+        "Date": "Tuesday, 14th April 2026",
+        "Time": "3.30pm-5.30pm",
+        "Course": "MATH 563 Advanced Discrete Mathematics",
+        "Class": "PG1",
+        "Candidates": "13",
+        "To_Print": "15",
+        "Venues": [
+            "SF1"
+        ]
+    },
+    {
+        "Date": "Tuesday, 14th April 2026",
+        "Time": "3.30pm-5.30pm",
+        "Course": "MATH 363 Theoritical Mechanics",
+        "Class": "M3",
+        "Candidates": "95",
+        "To_Print": "101",
+        "Venues": [
+            "SF8"
+        ]
+    },
+    {
+        "Date": "Tuesday, 14th April 2026",
+        "Time": "3.30pm-5.30pm",
+        "Course": "ACTS 353 Mathematical Corporate Finance I",
+        "Class": "AS3",
+        "Candidates": "90",
+        "To_Print": "96",
+        "Venues": [
+            "GF17",
+            "GF18",
+            "GF19"
+        ]
+    },
+    {
+        "Date": "Tuesday, 14th April 2026",
+        "Time": "3.30pm-5.30pm",
+        "Course": "STAT 355 Sample Survey Theory & Methods I",
+        "Class": "ST3",
+        "Candidates": "106",
+        "To_Print": "112",
+        "Venues": [
+            "FF1",
+            "FF5",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "Tuesday, 14th April 2026",
+        "Time": "3.30pm-5.30pm",
+        "Course": "MET 253 Fortran for Scientific Computing",
+        "Class": "MET2",
+        "Candidates": "90",
+        "To_Print": "96",
+        "Venues": [
+            "SF7"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 15, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "ENGL 157 Communication Skills I",
+        "Class": "ES1",
+        "Candidates": "157",
+        "To_Print": "166",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 15, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "BACG 555 Modern Statistical Methods",
+        "Class": "PG1",
+        "Candidates": "10",
+        "To_Print": "12",
+        "Venues": [
+            "SF8"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 15, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "CHEM 575 Applied Organic Chemistry",
+        "Class": "PG1",
+        "Candidates": "13",
+        "To_Print": "15",
+        "Venues": [
+            "SF8"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 15, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "CSDF 557 Digital Forensics",
+        "Class": "PG1",
+        "Candidates": "45",
+        "To_Print": "48",
+        "Venues": [
+            "SF8"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 15, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "CHEM 763 Advanced Group Chemistry",
+        "Class": "PG1",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 15, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "FSC 573 Trace Evidence Analysis",
+        "Class": "PG1",
+        "Candidates": "3",
+        "To_Print": "4",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 15, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "MIT 559 Management Information Systems",
+        "Class": "PG1",
+        "Candidates": "23",
+        "To_Print": "25",
+        "Venues": [
+            "SF8"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 15, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "BIOL 355 Entomology I",
+        "Class": "B3",
+        "Candidates": "478",
+        "To_Print": "503",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 15, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "OPT 473 Diseases of the Anterior Segment",
+        "Class": "OD4",
+        "Candidates": "161",
+        "To_Print": "170",
+        "Venues": [
+            "SF1",
+            "SF7"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 15, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "MATH 479 Algebraic Topology",
+        "Class": "M4",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "SF7"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 15, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "FST 255 Metabolism in Health & Diseases I",
+        "Class": "FST2",
+        "Candidates": "177",
+        "To_Print": "187",
+        "Venues": [
+            "TF1",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "Wednesday, 15th April 2026",
+        "Time": "12.00pm-2.00pm",
+        "Course": "ENGL 157 Communication Skills I",
+        "Class": "OD1",
+        "Candidates": "145",
+        "To_Print": "153",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "Wednesday, 15th April 2026",
+        "Time": "12.00pm-2.00pm",
+        "Course": "CSM 491 Graph Theory & its Application",
+        "Class": "CS4",
+        "Candidates": "506",
+        "To_Print": "532",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "Wednesday, 15th April 2026",
+        "Time": "12.00pm-2.00pm",
+        "Course": "BCHEM 455 Molecular Biology and Biotechnology",
+        "Class": "BC4",
+        "Candidates": "297",
+        "To_Print": "313",
+        "Venues": [
+            "FF1",
+            "FF5",
+            "FF24",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "Wednesday, 15th April 2026",
+        "Time": "12.00pm-2.00pm",
+        "Course": "CHEM 563 Advanced Organomettallic Chemistry",
+        "Class": "PG1",
+        "Candidates": "3",
+        "To_Print": "4",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "Wednesday, 15th April 2026",
+        "Time": "12.00pm-2.00pm",
+        "Course": "ENVS 255 Chemical & Biological Oceanograp",
+        "Class": "ES2",
+        "Candidates": "150",
+        "To_Print": "159",
+        "Venues": [
+            "FF5",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "Wednesday, 15th April 2026",
+        "Time": "12.00pm-2.00pm",
+        "Course": "NUT 557 Diet Therapy",
+        "Class": "PG1",
+        "Candidates": "28",
+        "To_Print": "30",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "Wednesday, 15th April 2026",
+        "Time": "12.00pm-2.00pm",
+        "Course": "BCHEM 775 Advance Analytical Biochemistry",
+        "Class": "PG1",
+        "Candidates": "4",
+        "To_Print": "5",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "Wednesday, 15th April 2026",
+        "Time": "12.00pm-2.00pm",
+        "Course": "NUT 751 Nutrition in Developing Countries",
+        "Class": "PhD",
+        "Candidates": "7",
+        "To_Print": "8",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "Wednesday, 15th April 2026",
+        "Time": "12.00pm-2.00pm",
+        "Course": "MET 357 Cloud Microphysics",
+        "Class": "MET3",
+        "Candidates": "68",
+        "To_Print": "72",
+        "Venues": [
+            "SF19"
+        ]
+    },
+    {
+        "Date": "Wednesday, 15th April 2026",
+        "Time": "12.00pm-2.00pm",
+        "Course": "CHEM 795 Advanced Physical Chemistry",
+        "Class": "PhD1",
+        "Candidates": "1",
+        "To_Print": "2",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "Wednesday, 15th April 2026",
+        "Time": "12.00pm-2.00pm",
+        "Course": "FST 467 Food Enzymology",
+        "Class": "FST4",
+        "Candidates": "5",
+        "To_Print": "6",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "Wednesday, 15th April 2026",
+        "Time": "12.00pm-2.00pm",
+        "Course": "OPT 375 Ocular Anatomy & Physiology I",
+        "Class": "OD3",
+        "Candidates": "130",
+        "To_Print": "138",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "Wednesday, 15th April 2026",
+        "Time": "12.00pm-2.00pm",
+        "Course": "OPT 557 Low Vision I",
+        "Class": "OD5",
+        "Candidates": "100",
+        "To_Print": "120",
+        "Venues": [
+            "SF1"
+        ]
+    },
+    {
+        "Date": "Wednesday, 15th April 2026",
+        "Time": "12.00pm-2.00pm",
+        "Course": "FST 357 Principles Of Sensory Evaluation",
+        "Class": "FST3",
+        "Candidates": "136",
+        "To_Print": "144",
+        "Venues": [
+            "SF7",
+            "SF8"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 15, 2026",
+        "Time": "3.30pm-5.30pm",
+        "Course": "CSM 387 Data Structures I",
+        "Class": "CS3",
+        "Candidates": "610",
+        "To_Print": "642",
+        "Venues": [
+            "TF1",
+            "TF34",
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 15, 2026",
+        "Time": "3.30pm-5.30pm",
+        "Course": "ENVS 359 Environmental Laboratory Techniquess & Fieldwork III",
+        "Class": "ES3",
+        "Candidates": "155",
+        "To_Print": "164",
+        "Venues": [
+            "TF1",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 15, 2026",
+        "Time": "3.30pm-5.30pm",
+        "Course": "PHYM 551 Advanced Materials Characterization",
+        "Class": "PG1",
+        "Candidates": "1",
+        "To_Print": "2",
+        "Venues": [
+            "SF7"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 15, 2026",
+        "Time": "3.30pm-5.30pm",
+        "Course": "PHYG 731 Advanced Hydrogeology",
+        "Class": "PhD",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "SF7"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 15, 2026",
+        "Time": "3.30pm-5.30pm",
+        "Course": "BCHEM 571 Protein and Enzyme Biochemistr",
+        "Class": "PG1",
+        "Candidates": "14",
+        "To_Print": "16",
+        "Venues": [
+            "SF7"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 15, 2026",
+        "Time": "3.30pm-5.30pm",
+        "Course": "MATH 567/765 Stochastic Modelling I",
+        "Class": "PG1",
+        "Candidates": "6",
+        "To_Print": "7",
+        "Venues": [
+            "SF7"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 15, 2026",
+        "Time": "3.30pm-5.30pm",
+        "Course": "FSA 753 Advanced Food Toxicology",
+        "Class": "PhD",
+        "Candidates": "5",
+        "To_Print": "6",
+        "Venues": [
+            "SF7"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 15, 2026",
+        "Time": "3.30pm-5.30pm",
+        "Course": "CHEM 357 Nuclear Chemistry",
+        "Class": "C3",
+        "Candidates": "121",
+        "To_Print": "128",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 15, 2026",
+        "Time": "3.30pm-5.30pm",
+        "Course": "CHEM 773 Contemporary Topics in Natural Products I",
+        "Class": "PhD 1",
+        "Candidates": "1",
+        "To_Print": "2",
+        "Venues": [
+            "SF7"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 15, 2026",
+        "Time": "3.30pm-5.30pm",
+        "Course": "PHY 395 Solid State Physics II",
+        "Class": "P3",
+        "Candidates": "84",
+        "To_Print": "89",
+        "Venues": [
+            "SF1"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 15, 2026",
+        "Time": "3.30pm-5.30pm",
+        "Course": "BIOL 251 Basic Microbiology",
+        "Class": "B2",
+        "Candidates": "358",
+        "To_Print": "377",
+        "Venues": [
+            "TF1",
+            "TF34",
+            "FF1",
+            "FF5"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 15, 2026",
+        "Time": "3.30pm-5.30pm",
+        "Course": "MATH 591 Differential Geometry",
+        "Class": "PG1",
+        "Candidates": "3",
+        "To_Print": "4",
+        "Venues": [
+            "A7"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 16, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "ACTS 151 Introduction to Actuarial Practicality and Career Planning",
+        "Class": "AS1",
+        "Candidates": "100",
+        "To_Print": "106",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 16, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "STAT 153/MATH 153 Statistical Methods I",
+        "Class": "BC3",
+        "Candidates": "378",
+        "To_Print": "398",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 16, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "ENTO 555 Insect Ecology",
+        "Class": "PG1",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "A8"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 16, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "ECOL 555 Ecological Survey Methods",
+        "Class": "PG1",
+        "Candidates": "6",
+        "To_Print": "7",
+        "Venues": [
+            "A7"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 16, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "MICB 557 Environmental Microbiology",
+        "Class": "PG1",
+        "Candidates": "21",
+        "To_Print": "23",
+        "Venues": [
+            "A9"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 16, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "RPDB 555 Applied Developmental Biology",
+        "Class": "PG1",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "A9"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 16, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "ENVS 563 Environmental Management and Practice",
+        "Class": "PG1",
+        "Candidates": "36",
+        "To_Print": "39",
+        "Venues": [
+            "FF5"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 16, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "MATH 279 Mathematical Programming",
+        "Class": "M2",
+        "Candidates": "159",
+        "To_Print": "168",
+        "Venues": [
+            "TF1",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 16, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "CSM 281 Object Oriented Programming with JAVA",
+        "Class": "CS2",
+        "Candidates": "647",
+        "To_Print": "680",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20",
+            "TF1",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 16, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "NUT 503 Metabolism of Macro and Micro Nutrients",
+        "Class": "PG1",
+        "Candidates": "1",
+        "To_Print": "2",
+        "Venues": [
+            "FF1"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 16, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "BCHEM 487 Microbial & Enzyme Biotechnology",
+        "Class": "BC4",
+        "Candidates": "32",
+        "To_Print": "35",
+        "Venues": [
+            "FF5"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 16, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "FST 465 Ntrition & Health",
+        "Class": "FST4",
+        "Candidates": "41",
+        "To_Print": "44",
+        "Venues": [
+            "FF24"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 16, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "ACTS 351 Life Contigencies I",
+        "Class": "AS3",
+        "Candidates": "90",
+        "To_Print": "96",
+        "Venues": [
+            "A7",
+            "A8",
+            "A9",
+            "A10"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 16, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "STAT 353 Non-Parametric Statistics",
+        "Class": "ST3",
+        "Candidates": "106",
+        "To_Print": "112",
+        "Venues": [
+            "FF1"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 16, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "ECOL 751 Advanced Topics in Ecology",
+        "Class": "PhD",
+        "Candidates": "1",
+        "To_Print": "2",
+        "Venues": [
+            "FF1"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 16, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "CHEM 261 Titrimetric Methods of Analysis",
+        "Class": "C2",
+        "Candidates": "172",
+        "To_Print": "182",
+        "Venues": [
+            "TF1",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 16, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "BIOL 463 Aquatic Ecology",
+        "Class": "B4",
+        "Candidates": "384",
+        "To_Print": "404",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 16, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "CHEM 583 Quantum Chemistry",
+        "Class": "PG1",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "FF1"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 16, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "ENVS 457 Environmental Toxicology",
+        "Class": "ES4",
+        "Candidates": "100",
+        "To_Print": "106",
+        "Venues": [
+            "SF1"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 16, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "STAT 153/MATH 153 Statistical Methods I",
+        "Class": "B3",
+        "Candidates": "478",
+        "To_Print": "503",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 16, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "ACTS 557 Actuarial Mathematics I",
+        "Class": "PG1",
+        "Candidates": "3",
+        "To_Print": "4",
+        "Venues": [
+            "FF1"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 16, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "CHEM 169 Practical Chemistry I",
+        "Class": "gC1",
+        "Candidates": "117",
+        "To_Print": "124",
+        "Venues": [
+            "Comp Lab"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 16, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "STAT 759 Survival Analysis",
+        "Class": "PG1",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "FF24"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 16, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MATH 463 Integral Equations",
+        "Class": "M4",
+        "Candidates": "99",
+        "To_Print": "105",
+        "Venues": [
+            "FF1"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 16, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MSTAT 557 Stochastic Processes",
+        "Class": "PG1",
+        "Candidates": "27",
+        "To_Print": "29",
+        "Venues": [
+            "FF24"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 16, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "ACT 767 Advanced Survival Models",
+        "Class": "PhD",
+        "Candidates": "3",
+        "To_Print": "4",
+        "Venues": [
+            "FF24"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 16, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "STAT 455 Survival Analysis",
+        "Class": "ST4",
+        "Candidates": "91",
+        "To_Print": "97",
+        "Venues": [
+            "FF1"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 16, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "CSM 561 Advanced Database Systems",
+        "Class": "PG1",
+        "Candidates": "80",
+        "To_Print": "85",
+        "Venues": [
+            "GF17",
+            "GF18"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 16, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "ACTS 453 Mathematical Models in Finance",
+        "Class": "AS4",
+        "Candidates": "92",
+        "To_Print": "98",
+        "Venues": [
+            "GF17",
+            "GF18",
+            "GF19"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MAS 261/MGT 471 Principles of Management I",
+        "Class": "P4",
+        "Candidates": "75",
+        "To_Print": "80",
+        "Venues": [
+            "A7",
+            "A8",
+            "A9"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "FST 567 Food Biotechnology",
+        "Class": "PhD",
+        "Candidates": "1",
+        "To_Print": "2",
+        "Venues": [
+            "GF19"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "FST 359 Food Analysis",
+        "Class": "FST3",
+        "Candidates": "136",
+        "To_Print": "144",
+        "Venues": [
+            "GF17",
+            "GF18",
+            "GF19"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "PCOL 367 General Pharmacology",
+        "Class": "OD3",
+        "Candidates": "130",
+        "To_Print": "138",
+        "Venues": [
+            "FF5",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "PHY 399 Solid Mechanics",
+        "Class": "P3",
+        "Candidates": "4",
+        "To_Print": "5",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "PHYG 751 Computational Methods for Geophysics I",
+        "Class": "PhD",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "GF18"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BACG 553 Advanced Scientific and Technical Computing",
+        "Class": "PG",
+        "Candidates": "17",
+        "To_Print": "19",
+        "Venues": [
+            "GF17"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "CSDF 561 Python Security Application",
+        "Class": "PG1",
+        "Candidates": "29",
+        "To_Print": "31",
+        "Venues": [
+            "GF17"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "PHYN 551 Radiation Physics and Detection",
+        "Class": "PG1",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "GF18"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "PHYS 553 Advanced Classical Mechanics",
+        "Class": "PG1",
+        "Candidates": "8",
+        "To_Print": "9",
+        "Venues": [
+            "GF17"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "CSM 393 Operations Research I",
+        "Class": "CS3",
+        "Candidates": "649",
+        "To_Print": "682",
+        "Venues": [
+            "TF1",
+            "TF34",
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BIOL 159 Principles of Systematics",
+        "Class": "B1",
+        "Candidates": "502",
+        "To_Print": "528",
+        "Venues": [
+            "TF1",
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MATH 365 Differential Equations II",
+        "Class": "M3",
+        "Candidates": "95",
+        "To_Print": "101",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "PHY 255 Thermodynamics",
+        "Class": "P2",
+        "Candidates": "104",
+        "To_Print": "110",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BACG Advanced Scientific and Technical",
+        "Class": "PG1",
+        "Candidates": "10",
+        "To_Print": "12",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "STAT 559 Biostatistics",
+        "Class": "PG1",
+        "Candidates": "47",
+        "To_Print": "50",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "PHYG 553 Geology for Physicist",
+        "Class": "PG1",
+        "Candidates": "5",
+        "To_Print": "6",
+        "Venues": [
+            "GF18"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "OPT 475 French For Optometric Practice",
+        "Class": "OD4",
+        "Candidates": "161",
+        "To_Print": "170",
+        "Venues": [
+            "FF1",
+            "FF5"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MATH 561/761 Scientific and Technical Computing",
+        "Class": "PG1",
+        "Candidates": "26",
+        "To_Print": "28",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MATH 561 Scientific and Technical Computing",
+        "Class": "PG1",
+        "Candidates": "26",
+        "To_Print": "28",
+        "Venues": [
+            "GF18"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MET 553 Atmospheric Chemistry",
+        "Class": "PG1",
+        "Candidates": "5",
+        "To_Print": "6",
+        "Venues": [
+            "GF18"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "DIET 151 Introduction To Dietetics Practice",
+        "Class": "DIET1",
+        "Candidates": "77",
+        "To_Print": "82",
+        "Venues": [
+            "FF24"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "PHYS Advanced Classical Mechanics",
+        "Class": "PG1",
+        "Candidates": "8",
+        "To_Print": "9",
+        "Venues": [
+            "FF1"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "CHEM 269 Practicals Chemistry III",
+        "Class": "C2",
+        "Candidates": "172",
+        "To_Print": "182",
+        "Venues": [
+            "FF1",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "CHEM 353 Organic Synthesis & Spectroscopy",
+        "Class": "C3",
+        "Candidates": "117",
+        "To_Print": "124",
+        "Venues": [
+            "GF17",
+            "GF18",
+            "GF19",
+            "FF23"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "PST 565 Polymers as Materials",
+        "Class": "PG1",
+        "Candidates": "3",
+        "To_Print": "4",
+        "Venues": [
+            "GF19"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MET 355 Atmostpheric & Ocean Dynamics",
+        "Class": "MET3",
+        "Candidates": "68",
+        "To_Print": "72",
+        "Venues": [
+            "FF5"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MATH 361 Complex Analysis",
+        "Class": "M3",
+        "Candidates": "95",
+        "To_Print": "101",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "OPT 559 Ocular Neurology",
+        "Class": "OD5",
+        "Candidates": "100",
+        "To_Print": "106",
+        "Venues": [
+            "A7",
+            "A8",
+            "A9",
+            "A10"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MIT 561 Professional Development for IT Management",
+        "Class": "PG1",
+        "Candidates": "40",
+        "To_Print": "43",
+        "Venues": [
+            "SF19"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BCHEM 759 Vaccine Production Science",
+        "Class": "PG1",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "SF19"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "ENVS 153 Biogeography",
+        "Class": "ES1",
+        "Candidates": "210",
+        "To_Print": "222",
+        "Venues": [
+            "FF1",
+            "FF5",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "CSM 265 Ethical and Legal Implications of Co",
+        "Class": "CS2",
+        "Candidates": "647",
+        "To_Print": "680",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20",
+            "TF1",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BIT 153 Ethical and Legal Implications of Com",
+        "Class": "BIT1",
+        "Candidates": "322",
+        "To_Print": "339",
+        "Venues": [
+            "FF1",
+            "FF5",
+            "FF24",
+            "GF17",
+            "GF18"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MATH 177 Computing for Mathematics",
+        "Class": "M1",
+        "Candidates": "114",
+        "To_Print": "121",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "FST 571 Food Safety",
+        "Class": "PG1",
+        "Candidates": "9",
+        "To_Print": "10",
+        "Venues": [
+            "SF19"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "NUT 251 Nutrients",
+        "Class": "NUT2",
+        "Candidates": "217",
+        "To_Print": "229",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "STAT 251 Probability Distributions",
+        "Class": "M2",
+        "Candidates": "158",
+        "To_Print": "167",
+        "Venues": [
+            "TF1",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "STAT 269 Probability Distributions II",
+        "Class": "ST2",
+        "Candidates": "93",
+        "To_Print": "99",
+        "Venues": [
+            "A7",
+            "A8",
+            "A9",
+            "A10"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BIT 293 Web-Based Concepts and technologies I",
+        "Class": "BIT2",
+        "Candidates": "383",
+        "To_Print": "403",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BCHEM 461 Plant Tissue Culture Methodology",
+        "Class": "BC4",
+        "Candidates": "12",
+        "To_Print": "14",
+        "Venues": [
+            "FF24"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "CSM 395 Introduction To Artificial Intelligence",
+        "Class": "CS3",
+        "Candidates": "649",
+        "To_Print": "682",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 17, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BCHEM 557 Gene Cloning, Expression and Analysis",
+        "Class": "PG1",
+        "Candidates": "18",
+        "To_Print": "20",
+        "Venues": [
+            "GF17"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BCHEM 363 Biochemical Engineering I",
+        "Class": "BC3",
+        "Candidates": "378",
+        "To_Print": "398",
+        "Venues": [
+            "TF1",
+            "TF34",
+            "FF1",
+            "FF5",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BIT 261 Information Systems in Organisation",
+        "Class": "BIT2",
+        "Candidates": "394",
+        "To_Print": "400",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BACG 559 Research Ethics and Scientific Communication",
+        "Class": "PG1",
+        "Candidates": "10",
+        "To_Print": "12",
+        "Venues": [
+            "FF24"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BCHEM 591 Biochemistry and Structural Biology of Infective Agents",
+        "Class": "PG1",
+        "Candidates": "12",
+        "To_Print": "13",
+        "Venues": [
+            "FF5"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BCHEM 751 Cell Physiology and Biochemistry",
+        "Class": "PG1",
+        "Candidates": "6",
+        "To_Print": "7",
+        "Venues": [
+            "FF24"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "FST 363 Food Additives",
+        "Class": "FST3",
+        "Candidates": "136",
+        "To_Print": "144",
+        "Venues": [
+            "TF1",
+            "TF24"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "FSC 577 General Forensics, Criminal Law and Police Administration",
+        "Class": "PG1",
+        "Candidates": "3",
+        "To_Print": "4",
+        "Venues": [
+            "GF18"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MATH 593/763 Number Theory I",
+        "Class": "PG1",
+        "Candidates": "9",
+        "To_Print": "10",
+        "Venues": [
+            "GF17"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MATH 373 Topology I",
+        "Class": "M3",
+        "Candidates": "95",
+        "To_Print": "101",
+        "Venues": [
+            "FF1"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "ACTS 381 Simulation Methods for Actuarial Science",
+        "Class": "AS3",
+        "Candidates": "90",
+        "To_Print": "96",
+        "Venues": [
+            "GF17",
+            "GF18",
+            "GF19"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BIOL 557 Environmental Microbiology",
+        "Class": "PG1",
+        "Candidates": "36",
+        "To_Print": "39",
+        "Venues": [
+            "FF5"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MATH 467 Special Relativity",
+        "Class": "M4",
+        "Candidates": "18",
+        "To_Print": "20",
+        "Venues": [
+            "FF24"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "STAT 371 Sample Survey Theory",
+        "Class": "AS4",
+        "Candidates": "13",
+        "To_Print": "15",
+        "Venues": [
+            "FF5"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "FC 181 French for Communication I",
+        "Class": "B2",
+        "Candidates": "171",
+        "To_Print": "181",
+        "Venues": [
+            "SF19",
+            "SF20",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "ENVS 261 Environmental Laboratory Techniques I",
+        "Class": "ES2",
+        "Candidates": "150",
+        "To_Print": "159",
+        "Venues": [
+            "SF7",
+            "SF8"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "STAT 473 Further Topics in Regression",
+        "Class": "ST4",
+        "Candidates": "10",
+        "To_Print": "12",
+        "Venues": [
+            "B23"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "Analysis Ecosysten, Conservation and Vegetation Analysis",
+        "Class": "PG1",
+        "Candidates": "36",
+        "To_Print": "39",
+        "Venues": [
+            "GF17"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "MET 551 Climate Change in Sub-Saharan Africa",
+        "Class": "PG1",
+        "Candidates": "5",
+        "To_Print": "6",
+        "Venues": [
+            "A7"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "PHYG 551 Global Geophysics",
+        "Class": "PG1",
+        "Candidates": "5",
+        "To_Print": "6",
+        "Venues": [
+            "A8"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "ACTS 559 Finance and Financial Reporting",
+        "Class": "PG1",
+        "Candidates": "3",
+        "To_Print": "4",
+        "Venues": [
+            "A9"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "BTC 753 Research Methods and Scientific Writing I",
+        "Class": "PhD",
+        "Candidates": "1",
+        "To_Print": "2",
+        "Venues": [
+            "A9"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "PHYS 551 Theory of Fields",
+        "Class": "PG1",
+        "Candidates": "12",
+        "To_Print": "14",
+        "Venues": [
+            "GF17"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "NUT 503 Macro and Micronutrients",
+        "Class": "PG1",
+        "Candidates": "29",
+        "To_Print": "31",
+        "Venues": [
+            "GF19"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "CSM 571 Computational Theory",
+        "Class": "PG1",
+        "Candidates": "62",
+        "To_Print": "66",
+        "Venues": [
+            "A7",
+            "A8",
+            "A9"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "PST 553 Research Methods I",
+        "Class": "PG1",
+        "Candidates": "31",
+        "To_Print": "34",
+        "Venues": [
+            "GF18"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "PHY 397 Scientific Programming for Physics",
+        "Class": "P3",
+        "Candidates": "5",
+        "To_Print": "6",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "BCHEM 153 General Biochemistry I",
+        "Class": "BC1",
+        "Candidates": "383",
+        "To_Print": "403",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "STAT 767 Computational Statistics and Data Science",
+        "Class": "PG1",
+        "Candidates": "4",
+        "To_Print": "5",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "PHY 393 Microstructural Characterization",
+        "Class": "P3",
+        "Candidates": "8",
+        "To_Print": "9",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "PHY 379 Analogue Circuits",
+        "Class": "P3",
+        "Candidates": "31",
+        "To_Print": "34",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "PST 553 Research Methods I",
+        "Class": "PG1",
+        "Candidates": "31",
+        "To_Print": "34",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "PHY 369 Radiobiology I",
+        "Class": "P3",
+        "Candidates": "24",
+        "To_Print": "26",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "CSM 165 Discrete Mathematics for Compute",
+        "Class": "CS1",
+        "Candidates": "420",
+        "To_Print": "442",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "CHEM 151 Basic Inorganic Chemistry",
+        "Class": "C1",
+        "Candidates": "117",
+        "To_Print": "124",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "OPT 477 Medical Sociology",
+        "Class": "OD4",
+        "Candidates": "161",
+        "To_Print": "170",
+        "Venues": [
+            "FF1",
+            "FF5"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "CSM 273 Linear & Numerical Algebra",
+        "Class": "CS2",
+        "Candidates": "647",
+        "To_Print": "680",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "PSA 755 Quantitative Microbial Risk Assessment",
+        "Class": "PhD",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BIOL 359 Immunology",
+        "Class": "B3",
+        "Candidates": "478",
+        "To_Print": "503",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "PHY 385 Introductory Geophysics",
+        "Class": "P3",
+        "Candidates": "17",
+        "To_Print": "19",
+        "Venues": [
+            "GF19"
+        ]
+    },
+    {
+        "Date": "MONDAY, APRIL 20, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BIT 165 Discrete Mathematics for Computer Scientist I",
+        "Class": "BIT1",
+        "Candidates": "322",
+        "To_Print": "339",
+        "Venues": [
+            "FF1",
+            "FF5",
+            "FF24",
+            "GF17",
+            "G18"
+        ]
+    },
+    {
+        "Date": "Tuesday, 21st April 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "STAT 765 Theory of Econometrics",
+        "Class": "PhD",
+        "Candidates": "3",
+        "To_Print": "4",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "Tuesday, 21st April 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "BACG 759 Cancer Genomics",
+        "Class": "PhD",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "Tuesday, 21st April 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "BCHEM 569 Cancer Biology",
+        "Class": "PG1",
+        "Candidates": "9",
+        "To_Print": "10",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "Tuesday, 21st April 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "CHEM 765 Advanced Research Methods I",
+        "Class": "PG1",
+        "Candidates": "8",
+        "To_Print": "9",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "Tuesday, 21st April 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "ENVS 361 Research Methods",
+        "Class": "ES3",
+        "Candidates": "155",
+        "To_Print": "164",
+        "Venues": [
+            "FF1",
+            "FF5"
+        ]
+    },
+    {
+        "Date": "Tuesday, 21st April 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "PHYC 585 Renewable Energy Resourses and Systems",
+        "Class": "PG1",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "Tuesday, 21st April 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "FST 263 Food Service Operations & Managem",
+        "Class": "FST2",
+        "Candidates": "30",
+        "To_Print": "33",
+        "Venues": [
+            "FF24"
+        ]
+    },
+    {
+        "Date": "Tuesday, 21st April 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "BCHEM 471 Immunology",
+        "Class": "BC4",
+        "Candidates": "275",
+        "To_Print": "290",
+        "Venues": [
+            "FF1",
+            "FF5",
+            "FF24",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "Tuesday, 21st April 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "STAT 359 Stochastic Processes I",
+        "Class": "ST3",
+        "Candidates": "106",
+        "To_Print": "112",
+        "Venues": [
+            "SF1"
+        ]
+    },
+    {
+        "Date": "Tuesday, 21st April 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "MATH 395 Mathematics Analysis For Physics",
+        "Class": "P3",
+        "Candidates": "84",
+        "To_Print": "89",
+        "Venues": [
+            "SF8"
+        ]
+    },
+    {
+        "Date": "Tuesday, 21st April 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "CSM 495 Introduction to Software Engineering",
+        "Class": "CS4",
+        "Candidates": "506",
+        "To_Print": "532",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "Tuesday, 21st April 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "CSM 157 Introduction to Structured Program Design",
+        "Class": "CS1",
+        "Candidates": "420",
+        "To_Print": "442",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "Tuesday, 21st April 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "BIT 157 Introduction to Structured Program Design",
+        "Class": "BIT1",
+        "Candidates": "322",
+        "To_Print": "339",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "Tuesday, 21st April 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "MET 251 Atmospheric Physics I",
+        "Class": "MET 2",
+        "Candidates": "90",
+        "To_Print": "96",
+        "Venues": [
+            "A7",
+            "A8",
+            "A9",
+            "A10"
+        ]
+    },
+    {
+        "Date": "Tuesday, 21st April 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "CHEM 451 Group Theory & Inorganic",
+        "Class": "C4",
+        "Candidates": "88",
+        "To_Print": "95",
+        "Venues": [
+            "GF17",
+            "GF18",
+            "GF19"
+        ]
+    },
+    {
+        "Date": "Tuesday, 21st April 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "Spectroscopy ENVS 459 Environmental Analytical Methods",
+        "Class": "ES4",
+        "Candidates": "100",
+        "To_Print": "106",
+        "Venues": [
+            "SF1"
+        ]
+    },
+    {
+        "Date": "Tuesday, 21st April 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "FST 557/761 Food Products Development and Sensory Evaluation",
+        "Class": "PG1",
+        "Candidates": "20",
+        "To_Print": "22",
+        "Venues": [
+            "SF8"
+        ]
+    },
+    {
+        "Date": "Tuesday, 21st April 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "LAW 151 Law of Contract I",
+        "Class": "FST4",
+        "Candidates": "6",
+        "To_Print": "7",
+        "Venues": [
+            "SF8"
+        ]
+    },
+    {
+        "Date": "TUESDAY, 21st APRIL 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "SMS 351 Head & Neck Anatomy",
+        "Class": "OD3",
+        "Candidates": "130",
+        "To_Print": "138",
+        "Venues": [
+            "FF1",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "TUESDAY, 21st APRIL 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "PHY 263 Nuclear Physics",
+        "Class": "P2",
+        "Candidates": "108",
+        "To_Print": "114",
+        "Venues": [
+            "GF17",
+            "GF18",
+            "GF19"
+        ]
+    },
+    {
+        "Date": "TUESDAY, 21st APRIL 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "STAT 155 Probability & Statistics",
+        "Class": "AS1",
+        "Candidates": "100",
+        "To_Print": "106",
+        "Venues": [
+            "FF1"
+        ]
+    },
+    {
+        "Date": "TUESDAY, 21st APRIL 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "CHEM 251 Main Group & Introduction to Transition Metal Chemistry",
+        "Class": "C2",
+        "Candidates": "172",
+        "To_Print": "182",
+        "Venues": [
+            "TF1",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "TUESDAY, 21st APRIL 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "CHEM 351 Inorganic Polymers & Electron Deficient Compounds",
+        "Class": "C3",
+        "Candidates": "117",
+        "To_Print": "132",
+        "Venues": [
+            "FF5",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "TUESDAY, 21st APRIL 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "MATH 275 Linear Algebra II",
+        "Class": "M2",
+        "Candidates": "159",
+        "To_Print": "168",
+        "Venues": [
+            "TF1",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "TUESDAY, 21st APRIL 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "FST 557 Food Products Development and Sensory Evaluation",
+        "Class": "PG1",
+        "Candidates": "10",
+        "To_Print": "11",
+        "Venues": [
+            "FF1"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 21, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "STAT 457 Design & Analysis of Experiment",
+        "Class": "ST4",
+        "Candidates": "91",
+        "To_Print": "97",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 21, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "STAT 485 Experimental Data Analysis",
+        "Class": "AS4",
+        "Candidates": "22",
+        "To_Print": "24",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 21, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "FST 151 Introductory Food Science and Technology",
+        "Class": "FST1",
+        "Candidates": "93",
+        "To_Print": "99",
+        "Venues": [
+            "SF1"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 21, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "PHY 469 Programming with Structured Languages",
+        "Class": "P4",
+        "Candidates": "9",
+        "To_Print": "10",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 21, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MET 457 Climate Change: Science, Policy & Management",
+        "Class": "MET4",
+        "Candidates": "51",
+        "To_Print": "55",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 21, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MSTAT 563 Econommetrics",
+        "Class": "PG1",
+        "Candidates": "11",
+        "To_Print": "13",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 21, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "NUT 565 Nutrition in the Human Life Cycle",
+        "Class": "PG1",
+        "Candidates": "28",
+        "To_Print": "30",
+        "Venues": [
+            "SF1"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 21, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MIT 561 Image Processing",
+        "Class": "PG1",
+        "Candidates": "23",
+        "To_Print": "25",
+        "Venues": [
+            "SF1"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 21, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "PHY 471 Optoelectronics I",
+        "Class": "P4",
+        "Candidates": "10",
+        "To_Print": "12",
+        "Venues": [
+            "SF1"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 21, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "PHY 477 Electrical & Electromagnetic Propecting Methods",
+        "Class": "P4",
+        "Candidates": "13",
+        "To_Print": "15",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 21, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "PHY 481 Steel Technology & Corrosion Science",
+        "Class": "P4",
+        "Candidates": "5",
+        "To_Print": "6",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 21, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "PHY 485 Computational Physics I",
+        "Class": "P4",
+        "Candidates": "7",
+        "To_Print": "8",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 21, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MATH 175 Vectors and Mechanics",
+        "Class": "M1",
+        "Candidates": "114",
+        "To_Print": "121",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 21, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "PHY 463 Health Physics I",
+        "Class": "P4",
+        "Candidates": "29",
+        "To_Print": "31",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 21, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "CSM 291 System Analysis & Design 1",
+        "Class": "CS2",
+        "Candidates": "647",
+        "To_Print": "680",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20",
+            "TF1",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "TUESDAY, APRIL 21, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BIT 291 System Analysis & Design 1",
+        "Class": "BIT2",
+        "Candidates": "394",
+        "To_Print": "415",
+        "Venues": [
+            "FF1",
+            "FF5",
+            "FF24",
+            "TF1",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "BCHEM 365 Molecular Genetics",
+        "Class": "BC3",
+        "Candidates": "378",
+        "To_Print": "398",
+        "Venues": [
+            "FF1",
+            "FF5",
+            "FF24",
+            "GF17",
+            "GF18",
+            "GF19",
+            "SF8"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "ACTS 451 Analysis of Survival Data",
+        "Class": "AS4",
+        "Candidates": "92",
+        "To_Print": "98",
+        "Venues": [
+            "SF1"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "FC 281 French for Communication III",
+        "Class": "P2",
+        "Candidates": "51",
+        "To_Print": "55",
+        "Venues": [
+            "SF7"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "ENVS 561 Environmental Pollution and Control",
+        "Class": "PG1",
+        "Candidates": "36",
+        "To_Print": "39",
+        "Venues": [
+            "GF17"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "STAT 453 Measure & Probability Theory",
+        "Class": "ST4",
+        "Candidates": "91",
+        "To_Print": "97",
+        "Venues": [
+            "A7",
+            "A8",
+            "A9",
+            "A10"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "MCS 651 Entrepreneurship and Innovation",
+        "Class": "PG1",
+        "Candidates": "14",
+        "To_Print": "16",
+        "Venues": [
+            "Sf20"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "CHEM 375 Chemistry and Society",
+        "Class": "C3",
+        "Candidates": "8",
+        "To_Print": "9",
+        "Venues": [
+            "SF8"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "PHY 357 Fluid Dynamics",
+        "Class": "P3",
+        "Candidates": "4",
+        "To_Print": "5",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "PHY 367 Medical Physics I",
+        "Class": "P3",
+        "Candidates": "24",
+        "To_Print": "26",
+        "Venues": [
+            "SF8"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "PHY 371 Object Oriented Programming with Java",
+        "Class": "P3",
+        "Candidates": "14",
+        "To_Print": "16",
+        "Venues": [
+            "SF19"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "PHY 391 Structural Defects in Crystals",
+        "Class": "P3",
+        "Candidates": "8",
+        "To_Print": "9",
+        "Venues": [
+            "SF20"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "PHY 381 Electronic Materials & Devices",
+        "Class": "P3",
+        "Candidates": "17",
+        "To_Print": "19",
+        "Venues": [
+            "SF7"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "PHY 387 Introductory Geology",
+        "Class": "P3",
+        "Candidates": "17",
+        "To_Print": "18",
+        "Venues": [
+            "GF18"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "BCHEM 757 Biochemistry of Free Radicals",
+        "Class": "PG1",
+        "Candidates": "1",
+        "To_Print": "2",
+        "Venues": [
+            "GF17"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "BIOL 451 Gene Expression, Modification & Genetic Engineering",
+        "Class": "B4",
+        "Candidates": "381",
+        "To_Print": "401",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "NUT 753 Nutrition in Endocrine Disorders",
+        "Class": "PhD",
+        "Candidates": "7",
+        "To_Print": "8",
+        "Venues": [
+            "FF24"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "GE 521 Fundamentals of Geographic Information Systems",
+        "Class": "PhD",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "FF24"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "BTC 759 Biomediation and Waste Management of Polluted Resources",
+        "Class": "PhD",
+        "Candidates": "1",
+        "To_Print": "2",
+        "Venues": [
+            "FF24"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "ENVS 263 Environmental Planning",
+        "Class": "ES2",
+        "Candidates": "150",
+        "To_Print": "159",
+        "Venues": [
+            "TF1",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "PHY 291 Mechanics & thermal Properties of Food Materials",
+        "Class": "FST2",
+        "Candidates": "177",
+        "To_Print": "187",
+        "Venues": [
+            "TF1",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "FST 459 Food Microbiology",
+        "Class": "FST4",
+        "Candidates": "75",
+        "To_Print": "80",
+        "Venues": [
+            "FF5"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "SCI 352 Research Design and Implementaion",
+        "Class": "FST3",
+        "Candidates": "136",
+        "To_Print": "144",
+        "Venues": [
+            "FF1",
+            "FF5"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "FSA 561 Advances in Food Safety Management Systems",
+        "Class": "PhD",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "FF24"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "ENTO 557 Principles of Insect Taxonomy",
+        "Class": "PG1",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "SF1"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "MICB 751 Modern Topics in Microbiology",
+        "Class": "PhD",
+        "Candidates": "7",
+        "To_Print": "8",
+        "Venues": [
+            "SF1"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "RPDB 753 Reproductive Immunology",
+        "Class": "PhD",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "SF1"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "LIMF 751 Current Topics in Limnology and Fisheries Science I",
+        "Class": "PhD",
+        "Candidates": "1",
+        "To_Print": "2",
+        "Venues": [
+            "SF7"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "ECOL 753 Functional Ecology",
+        "Class": "PhD",
+        "Candidates": "1",
+        "To_Print": "2",
+        "Venues": [
+            "SF7"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "ENTO 751 Advance Topics in Entomology",
+        "Class": "PhD",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "SF7"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "ECOL 557 Ecophysiology",
+        "Class": "PG1",
+        "Candidates": "6",
+        "To_Print": "7",
+        "Venues": [
+            "SF8"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "MICB 559 Medical Microbiology",
+        "Class": "PG1",
+        "Candidates": "19",
+        "To_Print": "20",
+        "Venues": [
+            "SF8"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "PARA 555 Laboratory Methods in Parasitology",
+        "Class": "PG1",
+        "Candidates": "4",
+        "To_Print": "5",
+        "Venues": [
+            "SF19"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "RPDB 557 Assisted Reproductive Technology and In-vitro Fertilization",
+        "Class": "PG1",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "SF19"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "MSTAT 551/STAT 751 Probability Theory",
+        "Class": "PG1",
+        "Candidates": "35",
+        "To_Print": "38",
+        "Venues": [
+            "FF24"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "MET 361 Tropical Meteorology",
+        "Class": "MET3",
+        "Candidates": "68",
+        "To_Print": "72",
+        "Venues": [
+            "SF7"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "MATH 461 Real Functions I",
+        "Class": "M4",
+        "Candidates": "99",
+        "To_Print": "102",
+        "Venues": [
+            "FF1"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "ENVS 759 Scientific Writing and Communication",
+        "Class": "PhD",
+        "Candidates": "5",
+        "To_Print": "6",
+        "Venues": [
+            "FF24"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "PHY 151 Introductory Mechanics",
+        "Class": "P1",
+        "Candidates": "65",
+        "To_Print": "69",
+        "Venues": [
+            "FF24"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "CSDF 563 Digital Forensics Software Tools",
+        "Class": "PG1",
+        "Candidates": "29",
+        "To_Print": "31",
+        "Venues": [
+            "A10"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MATH 567/767 Functional Analysis",
+        "Class": "PG1",
+        "Candidates": "12",
+        "To_Print": "14",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "FST 755 Special Topics I",
+        "Class": "PG1",
+        "Candidates": "6",
+        "To_Print": "7",
+        "Venues": [
+            "A7"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "FSC 577 Cybercrime and Digital Forensics",
+        "Class": "PG1",
+        "Candidates": "3",
+        "To_Print": "4",
+        "Venues": [
+            "A7"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "OPT 479 Research Methods",
+        "Class": "OD4",
+        "Candidates": "161",
+        "To_Print": "170",
+        "Venues": [
+            "TF1",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BIOL 253 Human Anatomy & Physiology I",
+        "Class": "OD2",
+        "Candidates": "135",
+        "To_Print": "143",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BACG 561 Mathematical Modelling in Biology",
+        "Class": "PG1",
+        "Candidates": "17",
+        "To_Print": "19",
+        "Venues": [
+            "SF20"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "STAT 773 Statistical Theory",
+        "Class": "PG1",
+        "Candidates": "4",
+        "To_Print": "5",
+        "Venues": [
+            "A7"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "CSM 399 Web-Based Concepts & Development",
+        "Class": "CS3",
+        "Candidates": "610",
+        "To_Print": "642",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "SOC 469 Enviromental Sociology",
+        "Class": "ES4",
+        "Candidates": "100",
+        "To_Print": "106",
+        "Venues": [
+            "SF1"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BCHEM 593 Plant Biochemistry",
+        "Class": "PG1",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "CSM 575 Computer Vision and Image Processing",
+        "Class": "PG1",
+        "Candidates": "80",
+        "To_Print": "85",
+        "Venues": [
+            "FF5"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "ENVS 265 Introduction To Remote Sensing",
+        "Class": "ES2",
+        "Candidates": "150",
+        "To_Print": "159",
+        "Venues": [
+            "FF1",
+            "FF5"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BIOL 151 Cell Structure",
+        "Class": "B1",
+        "Candidates": "502",
+        "To_Print": "528",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "WEDNESDAY, APRIL 22, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "CHEM 369 Practical Chemistry V",
+        "Class": "C3",
+        "Candidates": "117",
+        "To_Print": "124",
+        "Venues": [
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 23, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "MATH 471 Tensor Calculua",
+        "Class": "M4",
+        "Candidates": "18",
+        "To_Print": "20",
+        "Venues": [
+            "SF20"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 23, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "FTECH 481 Food Processing Technology I",
+        "Class": "BC4",
+        "Candidates": "101",
+        "To_Print": "107",
+        "Venues": [
+            "GF17",
+            "GF18",
+            "GF19"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 23, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "FST 453 Food Processing Technology I",
+        "Class": "FST4",
+        "Candidates": "75",
+        "To_Print": "80",
+        "Venues": [
+            "FF5"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 23, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "PHY 153 Electricity and Magnetism",
+        "Class": "C1",
+        "Candidates": "117",
+        "To_Print": "124",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 23, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "SMS 291 General Pathology I",
+        "Class": "OD3",
+        "Candidates": "130",
+        "To_Print": "138",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 23, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "ACTS 459 Financial Times Series",
+        "Class": "AS4",
+        "Candidates": "75",
+        "To_Print": "80",
+        "Venues": [
+            "FF5"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 23, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "CHEM 585 Advanced Chemical Kinematics",
+        "Class": "PG1",
+        "Candidates": "3",
+        "To_Print": "4",
+        "Venues": [
+            "FF1"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 23, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "CSM 497 Expert Systems",
+        "Class": "CS4",
+        "Candidates": "506",
+        "To_Print": "532",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 23, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "MET 459 Tropical Climatology",
+        "Class": "MET4",
+        "Candidates": "51",
+        "To_Print": "55",
+        "Venues": [
+            "FF1"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 23, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "MET 457 Climate Change: Science, Policy & Management",
+        "Class": "MET4",
+        "Candidates": "51",
+        "To_Print": "55",
+        "Venues": [
+            "FF5"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 23, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "ENVS 363 Introduction To Environmental Law I",
+        "Class": "ES3",
+        "Candidates": "155",
+        "To_Print": "164",
+        "Venues": [
+            "FF1",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 23, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "BCHEM 257 Organic Chemistry I",
+        "Class": "BC2",
+        "Candidates": "482",
+        "To_Print": "507",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 23, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "FST 555 Food Processing and Packaging",
+        "Class": "PG1",
+        "Candidates": "9",
+        "To_Print": "10",
+        "Venues": [
+            "FF5"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 23, 2026",
+        "Time": "12.00 pm - 2.00 pm",
+        "Course": "OPT 261 Physiological Optics I",
+        "Class": "OD2",
+        "Candidates": "135",
+        "To_Print": "143",
+        "Venues": [
+            "FF5",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 23, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MATH 265 Mathematical Methods I",
+        "Class": "C2",
+        "Candidates": "172",
+        "To_Print": "182",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 23, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "PCOL 569 Advanced Ocular Pharmacology",
+        "Class": "OD5",
+        "Candidates": "100",
+        "To_Print": "106",
+        "Venues": [
+            "A7",
+            "A8",
+            "A9",
+            "A10"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 23, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BTC 557 Applied Medical Biotechnology",
+        "Class": "PG1",
+        "Candidates": "8",
+        "To_Print": "9",
+        "Venues": [
+            "A10"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 23, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "MATH 559/583/759 Advanced Numerical Methods",
+        "Class": "PG1",
+        "Candidates": "60",
+        "To_Print": "64",
+        "Venues": [
+            "TF34"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 23, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "CHEM 461 Instrumental Methods of Analysis",
+        "Class": "C4",
+        "Candidates": "88",
+        "To_Print": "93",
+        "Venues": [
+            "GF17",
+            "GF18",
+            "GF19"
+        ]
+    },
+    {
+        "Date": "THURSDAY, APRIL 23, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "BIOL 257 Plant Growth & Development",
+        "Class": "B2",
+        "Candidates": "358",
+        "To_Print": "360",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 24, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "BIOL 153 Introductory Genetics",
+        "Class": "B1",
+        "Candidates": "502",
+        "To_Print": "528",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 24, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "BIOL 153 Medical Genetics",
+        "Class": "OD1",
+        "Candidates": "144",
+        "To_Print": "152",
+        "Venues": [
+            "FF1",
+            "FF5"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 24, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "ENVS 365 Environmental Geology",
+        "Class": "ES3",
+        "Candidates": "155",
+        "To_Print": "164",
+        "Venues": [
+            "TF1",
+            "TF34"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 24, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "STAT 351 Statistical Computing & Data",
+        "Class": "FST3",
+        "Candidates": "136",
+        "To_Print": "144",
+        "Venues": [
+            "FF1",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 24, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "Analysis I OPT 469 Clinical Optometry I",
+        "Class": "OD4",
+        "Candidates": "161",
+        "To_Print": "170",
+        "Venues": [
+            "FF1",
+            "FF24"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 24, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "CHEM 571 Physical Organic Chemistry",
+        "Class": "PG1",
+        "Candidates": "13",
+        "To_Print": "15",
+        "Venues": [
+            "GF17"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 24, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "BIOL 567 Research Methods",
+        "Class": "PG1",
+        "Candidates": "35",
+        "To_Print": "38",
+        "Venues": [
+            "GF17"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 24, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "BIOL 751 Responsible Conduct in Research",
+        "Class": "PG1",
+        "Candidates": "17",
+        "To_Print": "19",
+        "Venues": [
+            "GF18"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 24, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "MATH 183 Calculus for Physics I",
+        "Class": "P1",
+        "Candidates": "66",
+        "To_Print": "70",
+        "Venues": [
+            "GF17",
+            "GF18",
+            "GF19"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 24, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "CSM 297/BIT 297 Database Concepts & Technologies I",
+        "Class": "BIT2",
+        "Candidates": "394",
+        "To_Print": "415",
+        "Venues": [
+            "TF1"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 24, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "STAT 351 Statistical Computing & Data Analysis I",
+        "Class": "ST3",
+        "Candidates": "106",
+        "To_Print": "112",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 24, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "STAT 477 Time Series Analysis and Forcasting",
+        "Class": "M4",
+        "Candidates": "15",
+        "To_Print": "17",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 24, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "ACF 255 Financial Accounting I",
+        "Class": "AS1",
+        "Candidates": "100",
+        "To_Print": "106",
+        "Venues": [
+            "GF17",
+            "GF18",
+            "GF19"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 24, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "ACF 255/CSM 285 Financial Accounting I",
+        "Class": "CS3",
+        "Candidates": "649",
+        "To_Print": "682",
+        "Venues": [
+            "SF1",
+            "SF7",
+            "SF8",
+            "SF19",
+            "SF20",
+            "FF1",
+            "FF5"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 24, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "BACG 757 Graph Theory",
+        "Class": "PhD",
+        "Candidates": "2",
+        "To_Print": "3",
+        "Venues": [
+            "SF1"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 24, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "PHY 457 Electrodynamics",
+        "Class": "P4",
+        "Candidates": "9",
+        "To_Print": "10",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 24, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "PHY 479 Gravity & Magnetic Prospecting Methods CHEM 797 Physical Chemistry of Macrostructures CHEM 555 Thermal and Electro Analytical PST 557 Characterization of Polymers",
+        "Class": "P4",
+        "Candidates": "13",
+        "To_Print": "15",
+        "Venues": [
+            "SF1"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 24, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "PHY 483 Non-Ferrous Metals and Alloys",
+        "Class": "P4",
+        "Candidates": "5",
+        "To_Print": "6",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 24, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "PHY 465 Biophysics I",
+        "Class": "P4",
+        "Candidates": "29",
+        "To_Print": "31",
+        "Venues": [
+            "GF18"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 24, 2026",
+        "Time": "8.30 am - 10.30 am",
+        "Course": "PHY 467 Microprocessors I",
+        "Class": "P4",
+        "Candidates": "19",
+        "To_Print": "21",
+        "Venues": [
+            "Comp. Lab"
+        ]
+    },
+    {
+        "Date": "FRIDAY, APRIL 24, 2026",
+        "Time": "3.30 pm - 5.30 pm",
+        "Course": "CSM 297/BIT 297 Database Concepts & Technologies I",
+        "Class": "BIT2",
+        "Candidates": "394",
+        "To_Print": "415",
+        "Venues": [
+            "TF1"
+        ]
+    }
+]
